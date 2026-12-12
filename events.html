@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lakshya 2.0 | Events</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR: the same on all three pages -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Lakshya 2.0 logo">
+        <span>Lakshya 2.0</span>
+      </a>
+      <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h1>Events</h1>
+
+        <!-- FILTER BUTTONS: handled by js/filter.js -->
+        <div class="filter-bar">
+          <button class="filter-button active" data-filter="all">All</button>
+          <button class="filter-button" data-filter="technical">Technical</button>
+          <button class="filter-button" data-filter="cultural">Cultural</button>
+          <button class="filter-button" data-filter="sports">Sports</button>
+          <!-- Opens the 3-question pop-up: handled by js/event-finder.js -->
+          <button class="button" id="openFinder">Find my event</button>
+        </div>
+
+        <!-- EVENT CARDS -->
+        <div class="card-grid">
+        <article class="event-card technical" data-category="technical">
+          <div class="card-icon">&lt;/&gt;</div>
+          <div class="card-body">
+            <span class="tag">Technical</span>
+            <h3>Code Sprint</h3>
+            <p>A timed coding contest. Solve puzzles faster than everyone else.</p>
+            <a href="register.html?event=code-sprint">Register &rarr;</a>
+          </div>
+        </article>
+        <article class="event-card technical" data-category="technical">
+          <div class="card-icon">&lt;/&gt;</div>
+          <div class="card-body">
+            <span class="tag">Technical</span>
+            <h3>Robo Challenge</h3>
+            <p>Build a small robot and guide it through an obstacle course.</p>
+            <a href="register.html?event=robo-challenge">Register &rarr;</a>
+          </div>
+        </article>
+        <article class="event-card cultural" data-category="cultural">
+          <div class="card-icon">&#9733;</div>
+          <div class="card-body">
+            <span class="tag">Cultural</span>
+            <h3>Dance Fiesta</h3>
+            <p>Solo and group dance performances on any theme you like.</p>
+            <a href="register.html?event=dance-fiesta">Register &rarr;</a>
+          </div>
+        </article>
+        <article class="event-card cultural" data-category="cultural">
+          <div class="card-icon">&#9733;</div>
+          <div class="card-body">
+            <span class="tag">Cultural</span>
+            <h3>Battle of Bands</h3>
+            <p>Bring your band and play a live set in front of the crowd.</p>
+            <a href="register.html?event=battle-of-bands">Register &rarr;</a>
+          </div>
+        </article>
+        <article class="event-card sports" data-category="sports">
+          <div class="card-icon">&#9679;</div>
+          <div class="card-body">
+            <span class="tag">Sports</span>
+            <h3>Cricket Cup</h3>
+            <p>A knockout cricket tournament between college teams.</p>
+            <a href="register.html?event=cricket-cup">Register &rarr;</a>
+          </div>
+        </article>
+        <article class="event-card sports" data-category="sports">
+          <div class="card-icon">&#9679;</div>
+          <div class="card-body">
+            <span class="tag">Sports</span>
+            <h3>Chess Masters</h3>
+            <p>A quiet but intense chess tournament for all skill levels.</p>
+            <a href="register.html?event=chess-masters">Register &rarr;</a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- EVENT FINDER POP-UP: hidden until the button is clicked -->
+  <div class="finder" id="finder" hidden>
+    <div class="finder-box" role="dialog" aria-modal="true" aria-labelledby="finderTitle">
+      <button class="finder-close" id="finderClose" aria-label="Close">&times;</button>
+      <p class="finder-step" id="finderStep"></p>
+      <h2 id="finderTitle"></h2>
+      <div id="finderBody"></div>
+      <button class="link-button" id="finderBack" hidden>&lt; Back</button>
+    </div>
+  </div>
+
+  <!-- FOOTER: the same on all three pages (contact details are placeholders) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: 9567345690</p>
+        <p>Venue: L.D College of Engineering</p>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <p><a href="https://share.google/hQ18tRHWAjDXnNjUR" target="_blank" rel="noopener">Instagram</a></p>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT FILES: loaded last so the page is ready first -->
+  <script src="js/main.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/event-finder.js"></script>
+  <script src="js/arrow-click.js"></script>
+</body>
+</html>

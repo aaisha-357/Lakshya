@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lakshya 2.0 | Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR: the same on all three pages -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Lakshya 2.0 logo">
+        <span>Lakshya 2.0</span>
+      </a>
+      <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="register.html" class="active">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h1>Register</h1>
+        <p>Fill in all the fields. Nothing is sent anywhere; this is a practice form.</p>
+
+        <!-- REGISTRATION FORM: checked by js/validation.js -->
+        <form id="registerForm" class="form-box" novalidate>
+          <label for="name">Full name</label>
+          <input type="text" id="name" placeholder="Your name">
+          <span class="error" id="nameError"></span>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="name@example.com">
+          <span class="error" id="emailError"></span>
+
+          <label for="phone">Phone (10 digits)</label>
+          <input type="text" id="phone" placeholder="9876543210" inputmode="numeric">
+          <span class="error" id="phoneError"></span>
+
+          <label for="college">College</label>
+          <input type="text" id="college" placeholder="Your college name">
+          <span class="error" id="collegeError"></span>
+
+          <label for="event">Event</label>
+          <select id="event">
+            <option value="">Choose an event</option>
+            <option value="code-sprint">Code Sprint</option>
+            <option value="robo-challenge">Robo Challenge</option>
+            <option value="dance-fiesta">Dance Fiesta</option>
+            <option value="battle-of-bands">Battle of Bands</option>
+            <option value="cricket-cup">Cricket Cup</option>
+            <option value="chess-masters">Chess Masters</option>
+          </select>
+          <span class="error" id="eventError"></span>
+
+          <button type="submit" class="button">Submit</button>
+        </form>
+
+        <!-- Shown after a successful submit -->
+        <div class="success" id="successMessage" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: 9567345690</p>
+        <p>Venue: L.D College of Engineering</p>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <p><a href="https://share.google/hQ18tRHWAjDXnNjUR" target="_blank" rel="noopener">Instagram</a></p>
+
+      </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT FILES: loaded last so the page is ready first -->
+  <script src="js/main.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/arrow-click.js"></script>
+</body>
+</html>

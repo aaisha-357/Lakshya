@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lakshya 2.0 | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR: the same on all three pages -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Lakshya 2.0 logo">
+        <span>Lakshya 2.0</span>
+      </a>
+      <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO BANNER: event name, tagline and a button -->
+    <section class="hero">
+      <div class="container">
+        <h1>Lakshya 2.0</h1>
+        <p class="tagline">Legacy of Innovation</p>
+        <p>LDCE TechFest: Coming Soon!</p>
+        <a href="#about" class="button">About Lakshya</a>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN: numbers are filled in by js/countdown.js -->
+    <section class="countdown-band">
+      <div class="container">
+        <h2>Event starts in</h2>
+        <div class="countdown">
+          <div class="time-box"><span id="days">00</span><small>Days</small></div>
+          <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+          <div class="time-box"><span id="minutes">00</span><small>Minutes</small></div>
+          <div class="time-box"><span id="seconds">00</span><small>Seconds</small></div>
+        </div>
+        <p id="countdownMessage"></p>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <div class="container">
+        <h2>About Lakshya</h2>
+        <p>Lakshya means goal. And this TechFest is your chance to take that first step towards achieving it!Participate, explore, compete, and turn your ideas into reality.</p>
+        <div class="card-grid facts">
+          <div class="fact"><h3>Technical</h3><p>Coding and robotics.</p></div>
+          <div class="fact"><h3>Cultural</h3><p>Dance and music.</p></div>
+          <div class="fact"><h3>Sports</h3><p>Cricket and chess.</p></div>
+        </div>
+        <p><a href="events.html" class="button">See all events</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: 9567345690</p>
+        <p>Venue: L.D College of Engineering</p>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <p><a href="https://share.google/hQ18tRHWAjDXnNjUR" target="_blank" rel="noopener">Instagram</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT FILES: loaded last so the page is ready first -->
+  <script src="js/main.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/arrow-click.js"></script>
+</body>
+</html>
