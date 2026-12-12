@@ -10,8 +10,3 @@ js/event-finder.js  The 3-question "Find my event" pop-up (Events)
 js/validation.js    Form checking and success message (Register)
 js/arrow-click.js   The arrow-click effect (every page)
 images/logo.png     The Lakshya 2.0 logo
-
-THINGS YOU CAN CHANGE
-- Event date: top of js/countdown.js (EVENT_DATE)
-- Colours: top of css/style.css
-- Contact and social links: bottom of each .html file (inside <footer>)
